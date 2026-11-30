@@ -1,0 +1,209 @@
+/* ==============================
+   HALAMAN GAME FAVORIT
+============================== */
+
+body {
+    background: #0d0d2b;
+    color: #ffffff;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #0d0d2b;
+    border-bottom: 1px solid rgba(116, 80, 232, 0.12);
+}
+
+.profile-avatar {
+    display: block;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5c5e5, #9560f5);
+    border: 2px solid #8b5cf6;
+    box-shadow: 0 0 12px rgba(139, 92, 246, 0.4);
+}
+
+/* KONTEN */
+
+.favorite-page {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 390px;
+    margin: 0 auto;
+    padding: 48px 25px 55px;
+}
+
+.favorite-heading {
+    margin-bottom: 22px;
+}
+
+.favorite-heading h1 {
+    color: #ffffff;
+    font-size: 30px;
+    margin: 0 0 5px;
+}
+
+.favorite-heading p {
+    color: #aaa9c5;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* DAFTAR GAME */
+
+.favorite-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.favorite-card {
+    width: 100%;
+    min-height: 88px;
+    padding: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    background: #191939;
+    border: 1px solid #302d65;
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+.favorite-card:hover {
+    border-color: #7450e8;
+    background: #1e1e45;
+}
+
+/* LINK GAME */
+
+.favorite-game-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* COVER */
+
+.favorite-cover {
+    width: 80px;
+    height: 60px;
+    flex-shrink: 0;
+    border-radius: 7px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* INFO GAME */
+
+.favorite-info {
+    min-width: 0;
+}
+
+.favorite-info h3 {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 0 7px;
+}
+
+.favorite-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.favorite-meta .category {
+    background: #30265b;
+    color: #c4b5fd;
+    border-radius: 4px;
+    padding: 3px 7px;
+    font-size: 10px;
+}
+
+.favorite-meta .rating {
+    color: #fbbf24;
+    font-size: 11px;
+}
+
+/* TOMBOL HATI */
+
+.favorite-heart {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+
+    background: transparent;
+    border: none;
+
+    color: #a78bfa;
+    font-size: 23px;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.favorite-heart:hover {
+    transform: scale(1.15);
+}
+
+.favorite-heart.active {
+    color: #ff4568;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0a0a22;
+    border-top: 1px solid #302d65;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .favorite-page {
+        padding: 35px 20px 45px;
+    }
+
+    .favorite-heading h1 {
+        font-size: 25px;
+    }
+
+    .favorite-cover {
+        width: 70px;
+        height: 55px;
+    }
+
+    .favorite-info h3 {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .favorite-page {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .favorite-card {
+        gap: 8px;
+    }
+
+    .favorite-cover {
+        width: 62px;
+        height: 52px;
+    }
+
+    .favorite-info h3 {
+        font-size: 11px;
+    }
+}

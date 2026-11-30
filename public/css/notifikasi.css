@@ -1,0 +1,245 @@
+body {
+    background: #0d0d2b;
+    color: #ffffff;
+}
+
+.navbar {
+    background: #0d0d2b;
+    border-bottom: 1px solid rgba(116, 80, 232, 0.12);
+}
+
+.profile-avatar {
+    display: block;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5c5e5, #9560f5);
+    border: 2px solid #8b5cf6;
+    box-shadow: 0 0 12px rgba(139, 92, 246, 0.4);
+}
+
+/* HALAMAN */
+
+.notification-page {
+    width: 100%;
+    max-width: 800px;
+    min-height: 450px;
+    margin: auto;
+    padding: 45px 25px 60px;
+    box-sizing: border-box;
+}
+
+.notification-heading {
+    margin-bottom: 25px;
+}
+
+.notification-heading h1 {
+    font-size: 30px;
+    margin: 0 0 6px;
+}
+
+.notification-heading p {
+    color: #aaa9c5;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* PESAN */
+
+.success-message {
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    background: #153c35;
+    border: 1px solid #287c64;
+    border-radius: 8px;
+    color: #8ff0c7;
+    font-size: 13px;
+}
+
+/* CARD */
+
+.notification-card {
+    background: #191939;
+    border: 1px solid #302d65;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.notification-intro {
+    margin-bottom: 20px;
+}
+
+.notification-intro h2 {
+    font-size: 17px;
+    margin: 0 0 6px;
+}
+
+.notification-intro p {
+    color: #aaa9c5;
+    font-size: 12px;
+    margin: 0;
+}
+
+/* ITEM */
+
+.notification-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px 0;
+    border-top: 1px solid #302d65;
+}
+
+.notification-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.notification-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #25204d;
+    border: 1px solid #454078;
+    border-radius: 9px;
+    color: #a78bfa;
+    font-size: 18px;
+}
+
+.notification-info h3 {
+    margin: 0 0 5px;
+    font-size: 13px;
+}
+
+.notification-info p {
+    margin: 0;
+    color: #aaa9c5;
+    font-size: 11px;
+}
+
+/* SWITCH */
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 44px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #45445f;
+    border-radius: 30px;
+    transition: 0.25s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    bottom: 3px;
+    background: #ffffff;
+    border-radius: 50%;
+    transition: 0.25s;
+}
+
+.switch input:checked + .slider {
+    background: #7450e8;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(20px);
+}
+
+/* BUTTON */
+
+.notification-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #302d65;
+}
+
+.btn-cancel,
+.btn-save {
+    padding: 11px 18px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-cancel {
+    background: #252548;
+    border: 1px solid #45416f;
+    color: #ffffff;
+}
+
+.btn-save {
+    background: #7450e8;
+    border: 1px solid #7450e8;
+    color: #ffffff;
+}
+
+.btn-cancel:hover {
+    background: #30305b;
+}
+
+.btn-save:hover {
+    background: #8b68f0;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0a0a22;
+    border-top: 1px solid #302d65;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .notification-page {
+        padding: 35px 18px 45px;
+    }
+
+    .notification-heading h1 {
+        font-size: 25px;
+    }
+
+    .notification-card {
+        padding: 20px 15px;
+    }
+
+    .notification-info p {
+        line-height: 1.5;
+    }
+
+    .notification-actions {
+        flex-direction: column-reverse;
+    }
+
+    .btn-cancel,
+    .btn-save {
+        text-align: center;
+    }
+}

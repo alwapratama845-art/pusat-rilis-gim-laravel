@@ -1,0 +1,217 @@
+/* ==============================
+   HALAMAN PROFIL
+============================== */
+
+body {
+    background: #0d0d2b;
+    color: #ffffff;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #0d0d2b;
+    border-bottom: 1px solid rgba(116, 80, 232, 0.12);
+}
+
+.profile-avatar {
+    display: block;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5c5e5, #9560f5);
+    border: 2px solid #8b5cf6;
+    box-shadow: 0 0 12px rgba(139, 92, 246, 0.4);
+}
+
+/* KONTEN PROFIL */
+
+.profile-page {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 390px;
+    margin: 0 auto;
+    padding: 48px 25px 55px;
+}
+
+.profile-heading {
+    margin-bottom: 25px;
+}
+
+.profile-heading h1 {
+    font-size: 30px;
+    margin: 0 0 5px;
+    color: #ffffff;
+}
+
+.profile-heading p {
+    font-size: 13px;
+    color: #aaa9c5;
+    margin: 0;
+}
+
+/* LAYOUT */
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* KARTU PROFIL */
+
+.profile-card {
+    background: #191939;
+    border: 1px solid #302d65;
+    border-radius: 12px;
+    min-height: 185px;
+    padding: 22px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.profile-picture {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5c5e5, #9258f5);
+    border: 2px solid #9258f5;
+    box-shadow: 0 0 18px rgba(147, 88, 245, 0.55);
+    margin-bottom: 12px;
+}
+
+.profile-card h2 {
+    color: #ffffff;
+    font-size: 18px;
+    margin: 0 0 6px;
+}
+
+.profile-card p {
+    color: #aaa9c5;
+    font-size: 11px;
+    margin: 0;
+    word-break: break-word;
+}
+
+/* MENU PROFIL */
+
+.profile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.profile-menu form {
+    margin: 0;
+    width: 100%;
+}
+
+.profile-menu-item {
+    width: 100%;
+    min-height: 48px;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: #191939;
+    border: 1px solid #302d65;
+    border-radius: 9px;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 13px;
+    text-align: left;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.profile-menu-item:hover {
+    background: #22214b;
+    border-color: #8056ed;
+    transform: translateY(-1px);
+}
+
+.menu-icon {
+    width: 17px;
+    color: #a78bfa;
+    font-size: 18px;
+    text-align: center;
+}
+
+.menu-text {
+    flex: 1;
+}
+
+.menu-arrow {
+    color: #aaa9c5;
+    font-size: 24px;
+    line-height: 1;
+}
+
+/* LOGOUT */
+
+.logout-item {
+    color: #fb4567;
+}
+
+.logout-item .menu-icon {
+    color: #fb4567;
+}
+
+.logout-item:hover {
+    background: rgba(251, 69, 103, 0.08);
+    border-color: #fb4567;
+}
+
+/* FOOTER */
+
+.footer {
+    border-top: 1px solid #302d65;
+    background: #0a0a22;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .profile-page {
+        padding: 35px 20px 45px;
+    }
+
+    .profile-heading h1 {
+        font-size: 25px;
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .profile-card {
+        min-height: 190px;
+    }
+
+    .profile-menu-item {
+        min-height: 50px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .profile-page {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .profile-avatar {
+        width: 32px;
+        height: 32px;
+    }
+}

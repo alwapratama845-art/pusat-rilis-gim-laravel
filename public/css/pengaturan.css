@@ -1,0 +1,134 @@
+/* ==============================
+   HALAMAN PENGATURAN AKUN
+============================== */
+
+body {
+    background: #0d0d2b;
+    color: #ffffff;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #0d0d2b;
+    border-bottom: 1px solid rgba(116, 80, 232, 0.12);
+}
+
+.profile-avatar {
+    display: block;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5c5e5, #9560f5);
+    border: 2px solid #8b5cf6;
+    box-shadow: 0 0 12px rgba(139, 92, 246, 0.4);
+}
+
+/* KONTEN */
+
+.settings-page {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 390px;
+    margin: 0 auto;
+    padding: 48px 25px 55px;
+}
+
+.settings-heading {
+    margin-bottom: 22px;
+}
+
+.settings-heading h1 {
+    color: #ffffff;
+    font-size: 30px;
+    margin: 0 0 5px;
+}
+
+.settings-heading p {
+    color: #aaa9c5;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* DAFTAR PENGATURAN */
+
+.settings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.settings-item {
+    width: 100%;
+    min-height: 48px;
+    padding: 0 14px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: #191939;
+    border: 1px solid #302d65;
+    border-radius: 9px;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    transition: 0.2s;
+}
+
+.settings-item:hover {
+    background: #202047;
+    border-color: #7450e8;
+}
+
+/* IKON */
+
+.settings-icon {
+    width: 16px;
+    color: #a78bfa;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* TEKS */
+
+.settings-text {
+    flex: 1;
+    color: #ffffff;
+    font-size: 13px;
+}
+
+/* PANAH */
+
+.settings-arrow {
+    color: #c4b5fd;
+    font-size: 24px;
+    line-height: 1;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0a0a22;
+    border-top: 1px solid #302d65;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .settings-page {
+        padding: 35px 20px 45px;
+    }
+
+    .settings-heading h1 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .settings-page {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}

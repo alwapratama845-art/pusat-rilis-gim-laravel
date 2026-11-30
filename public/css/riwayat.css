@@ -1,0 +1,173 @@
+/* ==============================
+   HALAMAN RIWAYAT AKTIVITAS
+============================== */
+
+body {
+    background: #0d0d2b;
+    color: #ffffff;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #0d0d2b;
+    border-bottom: 1px solid rgba(116, 80, 232, 0.12);
+}
+
+.profile-avatar {
+    display: block;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5c5e5, #9560f5);
+    border: 2px solid #8b5cf6;
+    box-shadow: 0 0 12px rgba(139, 92, 246, 0.4);
+}
+
+/* KONTEN */
+
+.history-page {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 390px;
+    margin: 0 auto;
+    padding: 48px 25px 55px;
+}
+
+.history-heading {
+    margin-bottom: 22px;
+}
+
+.history-heading h1 {
+    color: #ffffff;
+    font-size: 30px;
+    margin: 0 0 5px;
+}
+
+.history-heading p {
+    color: #aaa9c5;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* DAFTAR AKTIVITAS */
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.history-card {
+    width: 100%;
+    min-height: 76px;
+    padding: 9px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background: #191939;
+    border: 1px solid #302d65;
+    border-radius: 10px;
+
+    text-decoration: none;
+    color: #ffffff;
+
+    transition: 0.2s;
+}
+
+.history-card:hover {
+    background: #202047;
+    border-color: #7450e8;
+}
+
+/* GAMBAR GAME */
+
+.history-cover {
+    width: 80px;
+    height: 48px;
+    flex-shrink: 0;
+
+    border-radius: 7px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* INFORMASI AKTIVITAS */
+
+.history-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.history-info h3 {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 0 6px;
+}
+
+.history-info p {
+    color: #aaa9c5;
+    font-size: 11px;
+    margin: 0;
+}
+
+/* PANAH */
+
+.history-arrow {
+    color: #aaa9c5;
+    font-size: 25px;
+    padding: 0 8px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0a0a22;
+    border-top: 1px solid #302d65;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .history-page {
+        padding: 35px 20px 45px;
+    }
+
+    .history-heading h1 {
+        font-size: 25px;
+    }
+
+    .history-cover {
+        width: 70px;
+        height: 45px;
+    }
+
+    .history-info h3 {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .history-page {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .history-card {
+        gap: 9px;
+    }
+
+    .history-cover {
+        width: 62px;
+        height: 42px;
+    }
+
+    .history-info h3 {
+        font-size: 11px;
+    }
+}
